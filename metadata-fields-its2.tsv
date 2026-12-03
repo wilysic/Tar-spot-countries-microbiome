@@ -1,0 +1,75 @@
+sample-id	Field	State	Region	Country	Study	fisheye_present	sample_date	Lesion_Phenotype	NameAll	taverage	tmax	tmin	Average_Temperature	Altitud_detail	Altitud	Corn_type
+#q2:types	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical
+Sacat-1	Santo Domingo Xenacoj	Sacatepequez	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-SD-P1-1	17.05	23.35	11.98	Below 23°C	1845	Above 1000 masl	No data
+Sacat-2	Santo Domingo Xenacoj	Sacatepequez	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-SD-P1-2	17.05	23.35	11.98	Below 23°C	1845	Above 1000 masl	No data
+Sacat-3	Santo Domingo Xenacoj	Sacatepequez	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-SD-P1-3	17.05	23.35	11.98	Below 23°C	1845	Above 1000 masl	No data
+Icta-3	Chimaltenango	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-CH-P1-3	17.05	23.35	11.98	Below 23°C	1760	Above 1000 masl	Variety
+Icta-1	Chimaltenango	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-CH-P1-1	17.05	23.35	11.98	Below 23°C	1760	Above 1000 masl	Variety
+Icta-2	Chimaltenango	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-CH-P1-2	17.05	23.35	11.98	Below 23°C	1760	Above 1000 masl	Variety
+Cubulco-1	Cubulco	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-CU-P3-1	24.27	31.08	17.75	Above 23°C	1000	Below 1000 masl	No data
+Cubulco-2	Cubulco	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-CU-P3-2	24.27	31.08	17.75	Above 23°C	1000	Below 1000 masl	No data
+Cubulco-3	Cubulco	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-CU-P3-3	24.27	31.08	17.75	Above 23°C	1000	Below 1000 masl	No data
+Eno6-1	El Eno	Sucumbios	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-EN-P3-4	24.77	30.38	20.93	Above 23°C	315	Below 1000 masl	Hybrid
+Eno6-2	El Eno	Sucumbios	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-EN-P3-5	24.77	30.38	20.93	Above 23°C	315	Below 1000 masl	Hybrid
+Eno9-1	El Eno	Sucumbios	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-EN-P3-1	24.77	30.38	20.93	Above 23°C	315	Below 1000 masl	Hybrid
+Eno9-2	El Eno	Sucumbios	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-EN-P3-2	24.77	30.38	20.93	Above 23°C	315	Below 1000 masl	Hybrid
+Eno9-3	El Eno	Sucumbios	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-EN-P3-3	24.77	30.38	20.93	Above 23°C	315	Below 1000 masl	Hybrid
+2Iba10-3	Ibarra	Imbabura	Andean Highlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 2	ECU-IB-P2-3	12.06	17.9	8.38	Below 23°C	2362	Above 1000 masl	Landrace
+2Iba18-1	Ibarra	Imbabura	Andean Highlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 2	ECU-IB-P2-4	12.06	17.9	8.38	Below 23°C	2362	Above 1000 masl	Landrace
+2Iba7-1	Ibarra	Imbabura	Andean Highlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 2	ECU-IB-P2-1	12.06	17.9	8.38	Below 23°C	2362	Above 1000 masl	Landrace
+2Iba7-3	Ibarra	Imbabura	Andean Highlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 2	ECU-IB-P2-2	12.06	17.9	8.38	Below 23°C	2362	Above 1000 masl	Landrace
+Iniap10-1	La Joya de los Sachas	Orellana	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-JS-P3-4	25.39	30.52	21.74	Above 23°C	250	Below 1000 masl	Hybrid
+Iniap10-2	La Joya de los Sachas	Orellana	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-JS-P3-5	25.39	30.52	21.74	Above 23°C	250	Below 1000 masl	Hybrid
+Iniap14-1	La Joya de los Sachas	Orellana	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-JS-P3-2	25.39	30.52	21.74	Above 23°C	250	Below 1000 masl	Hybrid
+Iniap14-2	La Joya de los Sachas	Orellana	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-JS-P3-3	25.39	30.52	21.74	Above 23°C	250	Below 1000 masl	Hybrid
+Iniap7-1	La Joya de los Sachas	Orellana	Amazon, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-JS-P3-1	25.39	30.52	21.74	Above 23°C	250	Below 1000 masl	Hybrid
+Ind13	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Fisheye	2023	Phenotype 2	U.S.-LPB-P2-2	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind14	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 2	U.S.-LPB-P2-3	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind15	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Fisheye	2023	Phenotype 2	U.S.-LPB-P2-4	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind20	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Fisheye	2023	Phenotype 2	U.S.-LPB-P2-9	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind12	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-1	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind16	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-5	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind17	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-6	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind18	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-7	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind19	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-8	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind21	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-10	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind22	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-11	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind23	La Porte B	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2023	Phenotype 1	U.S.-LPB-P1-12	17.2	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind1	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-1	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind2	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-2	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind3	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-3	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind4	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-4	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind5	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-5	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind6	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-6	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind7	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-7	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind8	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-8	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind9	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-9	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Ind10	La Porte A	Indiana	Midwest, U.S.	U.S.	Study D	Tar spot	2021	Phenotype 1	U.S.-LPA-P1-10	22.8	n/a	n/a	Below 23°C	225	Below 1000 masl	Hybrid
+Mocache-11	Mocache	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-MO-P3-3	25.26	29.25	22.66	Above 23°C	46	Below 1000 masl	Hybrid
+Mocache-2	Mocache	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-MO-P3-1	25.26	29.25	22.66	Above 23°C	46	Below 1000 masl	Hybrid
+Mocache-3	Mocache	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-MO-P3-2	25.26	29.25	22.66	Above 23°C	46	Below 1000 masl	Hybrid
+Parramos-1	Parramos	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-PA-P1-1	17.05	23.35	11.98	Below 23°C	2200	Above 1000 masl	Landrace
+Patzun-1	Patzun	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 2	GTM-PT-P2-1	17.05	23.35	11.98	Below 23°C	2225	Above 1000 masl	Hybrid
+Patzun-3	Patzun	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 2	GTM-PT-P2-3	17.05	23.35	11.98	Below 23°C	2225	Above 1000 masl	Hybrid
+Patzun-2	Patzun	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-PT-P1-2	17.05	23.35	11.98	Below 23°C	2225	Above 1000 masl	Hybrid
+Rio14-2	Pueblo Viejo	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2021	Phenotype 2	ECU-PV-P2-2	24.66	28.53	21.27	Above 23°C	8	Below 1000 masl	Hybrid
+Rio17-1	Pueblo Viejo	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2021	Phenotype 2	ECU-PV-P2-3	24.66	28.53	21.27	Above 23°C	8	Below 1000 masl	Hybrid
+Rio5-1	Pueblo Viejo	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2021	Phenotype 2	ECU-PV-P2-1	24.66	28.53	21.27	Above 23°C	8	Below 1000 masl	Hybrid
+9Quito5	Quito B	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 2	ECU-QUB-P2-3	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+8Quito1-1	Quito A	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUA-P1-1	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+8Quito9-1	Quito A	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUA-P1-2	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+8Quito9-2	Quito A	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUA-P1-3	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+8Quito9-3	Quito A	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUA-P1-4	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+9Quito1	Quito B	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUB-P1-1	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+9Quito12	Quito B	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUB-P1-5	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+9Quito3	Quito B	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUB-P1-2	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+9Quito7	Quito B	Pichincha	Andean Highlands, Ecuador	Ecuador	Study D	Tar spot	2022	Phenotype 1	ECU-QUB-P1-4	15.08	21.06	11.62	Below 23°C	2600	Above 1000 masl	Landrace
+Rabinal-1	Rabinal	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-RA-P3-1	24.27	31.08	17.75	Above 23°C	950	Below 1000 masl	No data
+Rabinal-2	Rabinal	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-RA-P3-2	24.27	31.08	17.75	Above 23°C	950	Below 1000 masl	No data
+Rabinal-3	Rabinal	Baja Verapaz	Central Highlands, Guatemala	Guatemala	Study D	Fisheye	2022	Phenotype 3	GTM-RA-P3-3	24.27	31.08	17.75	Above 23°C	950	Below 1000 masl	No data
+Tecpan-2	Tecpan	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-TE-P1-1	17.05	23.35	11.98	Below 23°C	2275	Above 1000 masl	Landrace
+Tecpan-3	Tecpan	Chimaltenango	Central Highlands, Guatemala	Guatemala	Study D	Tar spot	2022	Phenotype 1	GTM-TE-P1-2	17.05	23.35	11.98	Below 23°C	2275	Above 1000 masl	Landrace
+Vinces-16	Vinces	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-VI-P3-4	25.17	28.9	22.45	Above 23°C	17	Below 1000 masl	Hybrid
+Vinces-2	Vinces	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-VI-P3-1	25.17	28.9	22.45	Above 23°C	17	Below 1000 masl	Hybrid
+Vinces-3	Vinces	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-VI-P3-2	25.17	28.9	22.45	Above 23°C	17	Below 1000 masl	Hybrid
+Vinces-5	Vinces	Los Rios	Coastal Lowlands, Ecuador	Ecuador	Study D	Fisheye	2022	Phenotype 3	ECU-VI-P3-3	25.17	28.9	22.45	Above 23°C	17	Below 1000 masl	Hybrid

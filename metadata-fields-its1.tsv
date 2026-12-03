@@ -1,0 +1,75 @@
+Sample-id	Repetition	Lesion_Phenotype	Year	Storage	Country	Region	State	Field	Fisheye	taverage	tmax	tmin	Average_Temperature	Altitud_detail	Altitud	Corn_type	NameAll
+#q2:types	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	categorical	numeric	categorical	categorical	categorical
+Ecu-Eno-A1	Eno6-1	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Sucumbios	El Eno	Fisheye	24.77	30.38	20.93	Above 	315	Below 1000 masl	Hybrid	ECU-EN-P3-4
+Ecu-Eno-A2	Eno6-2	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Sucumbios	El Eno	Fisheye	24.77	30.38	20.93	Above 	315	Below 1000 masl	Hybrid	ECU-EN-P3-5
+Ecu-Eno-B1	Eno9-1	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Sucumbios	El Eno	Fisheye	24.77	30.38	20.93	Above 	315	Below 1000 masl	Hybrid	ECU-EN-P3-1
+Ecu-Eno-B2	Eno9-2	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Sucumbios	El Eno	Fisheye	24.77	30.38	20.93	Above 	315	Below 1000 masl	Hybrid	ECU-EN-P3-2
+Ecu-Eno-B3	Eno9-3	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Sucumbios	El Eno	Fisheye	24.77	30.38	20.93	Above 	315	Below 1000 masl	Hybrid	ECU-EN-P3-3
+Ecu-Ibarra-A1	2Iba10-3	Phenotype 2	2022	Dried	Ecuador	Andean Highlands, Ecuador	Imbabura	Ibarra	Fisheye	12.06	17.9	8.38	Below 	2362	Above 1000 masl	Landrace	ECU-IB-P2-3
+Ecu-Ibarra-A2	2Iba7-1	Phenotype 2	2022	Dried	Ecuador	Andean Highlands, Ecuador	Imbabura	Ibarra	Fisheye	12.06	17.9	8.38	Below 	2362	Above 1000 masl	Landrace	ECU-IB-P2-1
+Ecu-Ibarra-A3	2Iba7-3	Phenotype 2	2022	Dried	Ecuador	Andean Highlands, Ecuador	Imbabura	Ibarra	Fisheye	12.06	17.9	8.38	Below 	2362	Above 1000 masl	Landrace	ECU-IB-P2-2
+Ecu-Ibarra-A4	2Iba18-1	Phenotype 2	2022	Dried	Ecuador	Andean Highlands, Ecuador	Imbabura	Ibarra	Fisheye	12.06	17.9	8.38	Below 	2362	Above 1000 masl	Landrace	ECU-IB-P2-4
+Ecu-Iniap-A1	Ini14-1	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Orellana	La Joya de los Sachas	Fisheye	25.39	30.52	21.74	Above 	250	Below 1000 masl	Hybrid	ECU-JS-P3-2
+Ecu-Iniap-A2	Ini14-2	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Orellana	La Joya de los Sachas	Fisheye	25.39	30.52	21.74	Above 	250	Below 1000 masl	Hybrid	ECU-JS-P3-3
+Ecu-Iniap-B1	Ini10-1	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Orellana	La Joya de los Sachas	Fisheye	25.39	30.52	21.74	Above 	250	Below 1000 masl	Hybrid	ECU-JS-P3-4
+Ecu-Iniap-B2	Ini10-2	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Orellana	La Joya de los Sachas	Fisheye	25.39	30.52	21.74	Above 	250	Below 1000 masl	Hybrid	ECU-JS-P3-5
+Ecu-Iniap-C1	Ini7-1	Phenotype 3	2022	Dried	Ecuador	Amazon, Ecuador	Orellana	La Joya de los Sachas	Fisheye	25.39	30.52	21.74	Above 	250	Below 1000 masl	Hybrid	ECU-JS-P3-1
+Ecu-Moc-1	Moc2	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Mocache	Fisheye	25.26	29.25	22.66	Above 	46	Below 1000 masl	Hybrid	ECU-MO-P3-1
+Ecu-Moc-2	Moc3	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Mocache	Fisheye	25.26	29.25	22.66	Above 	46	Below 1000 masl	Hybrid	ECU-MO-P3-2
+Ecu-Moc-3	Moc11	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Mocache	Fisheye	25.26	29.25	22.66	Above 	46	Below 1000 masl	Hybrid	ECU-MO-P3-3
+Ecu-Quito-A1	8Qui9-1	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito A	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUA-P1-2
+Ecu-Quito-A2	8Qui9-2	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito A	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUA-P1-3
+Ecu-Quito-A3	8Qui9-3	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito A	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUA-P1-4
+Ecu-Quito-A4	8Qui1-1	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito A	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUA-P1-1
+Ecu-Quito-B1	9Qui7	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito B	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUB-P1-4
+Ecu-Quito-B2	9Qui1	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito B	Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUB-P1-1
+Ecu-Quito-B3	9Qui3	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito B	Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUB-P1-2
+Ecu-Quito-B4	9Qui5	Phenotype 2	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito B	Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUB-P2-3
+Ecu-Quito-B5	9Qui12	Phenotype 1	2022	Dried	Ecuador	Andean Highlands, Ecuador	Pichincha	Quito B	No Fisheye	15.08	21.06	11.62	Below 	2600	Above 1000 masl	Landrace	ECU-QUB-P1-5
+Ecu-Rio-A1	Rio14-2	Phenotype 2	2021	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Pueblo Viejo	Fisheye	24.66	28.53	21.27	Above 	8	Below 1000 masl	Hybrid	ECU-PV-P2-2
+Ecu-Rio-A2	Rio17-1	Phenotype 2	2021	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Pueblo Viejo	Fisheye	24.66	28.53	21.27	Above 	8	Below 1000 masl	Hybrid	ECU-PV-P2-3
+Ecu-Rio-A3	Rio5-1	Phenotype 2	2021	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Pueblo Viejo	Fisheye	24.66	28.53	21.27	Above 	8	Below 1000 masl	Hybrid	ECU-PV-P2-1
+Ecu-Vinc-1	Vin5	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Vinces	Fisheye	25.17	28.9	22.45	Above 	17	Below 1000 masl	Hybrid	ECU-VI-P3-3
+Ecu-Vinc-2	Vin3	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Vinces	Fisheye	25.17	28.9	22.45	Above 	17	Below 1000 masl	Hybrid	ECU-VI-P3-2
+Ecu-Vinc-3	Vin16	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Vinces	Fisheye	25.17	28.9	22.45	Above 	17	Below 1000 masl	Hybrid	ECU-VI-P3-4
+Ecu-Vinc-4	Vin2	Phenotype 3	2022	Dried	Ecuador	Coastal Lowlands, Ecuador	Los Rios	Vinces	Fisheye	25.17	28.9	22.45	Above 	17	Below 1000 masl	Hybrid	ECU-VI-P3-1
+Guate-Cub-1	GT-D1	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Cubulco	Fisheye	24.27	31.08	17.75	Above 	1000	Below 1000 masl	No data	GTM-CU-P3-1
+Guate-Cub-2	GT-D2	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Cubulco	Fisheye	24.27	31.08	17.75	Above 	1000	Below 1000 masl	No data	GTM-CU-P3-2
+Guate-Cub-3	GT-D3	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Cubulco	Fisheye	24.27	31.08	17.75	Above 	1000	Below 1000 masl	No data	GTM-CU-P3-3
+Guate-Icta-1	GT-H1	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Chimaltenango	No Fisheye	17.05	23.35	11.98	Below 	1760	Above 1000 masl	Variety	GTM-CH-P1-1
+Guate-Icta-2	GT-H2	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Chimaltenango	No Fisheye	17.05	23.35	11.98	Below 	1760	Above 1000 masl	Variety	GTM-CH-P1-2
+Guate-Icta-3	GT-H3	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Chimaltenango	No Fisheye	17.05	23.35	11.98	Below 	1760	Above 1000 masl	Variety	GTM-CH-P1-3
+Guate-Parramos-3	GT-I1	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Parramos	No Fisheye	17.05	23.35	11.98	Below 	2200	Above 1000 masl	Landrace	GTM-PA-P1-1
+Guate-Patzun-1	GT-G1	Phenotype 2	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Patzun	Fisheye	17.05	23.35	11.98	Below 	2225	Above 1000 masl	Hybrid	GTM-PT-P2-1
+Guate-Patzun-2	GT-G2	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Patzun	No Fisheye	17.05	23.35	11.98	Below 	2225	Above 1000 masl	Hybrid	GTM-PT-P1-2
+Guate-Patzun-3	GT-G3	Phenotype 2	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Patzun	Fisheye	17.05	23.35	11.98	Below 	2225	Above 1000 masl	Hybrid	GTM-PT-P2-3
+Guate-Rab-1	GT-E1	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Rabinal	Fisheye	24.27	31.08	17.75	Above 	950	Below 1000 masl	No data	GTM-RA-P3-1
+Guate-Rab-2	GT-E2	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Rabinal	Fisheye	24.27	31.08	17.75	Above 	950	Below 1000 masl	No data	GTM-RA-P3-2
+Guate-Rab-3	GT-E3	Phenotype 3	2022	Dried	Guatemala	Central Highlands, Guatemala	Baja Verapaz	Rabinal	Fisheye	24.27	31.08	17.75	Above 	950	Below 1000 masl	No data	GTM-RA-P3-3
+Guate-Sacat-1	GT-S1	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Sacatepequez	Santo Domingo Xenacoj	No Fisheye	17.05	23.35	11.98	Below 	1845	Above 1000 masl	No data	GTM-SD-P1-1
+Guate-Sacat-2	GT-S2	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Sacatepequez	Santo Domingo Xenacoj	No Fisheye	17.05	23.35	11.98	Below 	1845	Above 1000 masl	No data	GTM-SD-P1-2
+Guate-Sacat-3	GT-S3	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Sacatepequez	Santo Domingo Xenacoj	No Fisheye	17.05	23.35	11.98	Below 	1845	Above 1000 masl	No data	GTM-SD-P1-3
+Guate-Tecpan-1	GT-F2	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Tecpan	No Fisheye	17.05	23.35	11.98	Below 	2275	Above 1000 masl	Landrace	GTM-TE-P1-1
+Guate-Tecpan-2	GT-F3	Phenotype 1	2022	Dried	Guatemala	Central Highlands, Guatemala	Chimaltenango	Tecpan	No Fisheye	17.05	23.35	11.98	Below 	2275	Above 1000 masl	Landrace	GTM-TE-P1-2
+Indiana-Dry1	Ind1	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-1
+Indiana-Dry10	Ind10	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-10
+Indiana-Dry2	Ind2	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-2
+Indiana-Dry3	Ind3	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-3
+Indiana-Dry4	Ind4	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-4
+Indiana-Dry5	Ind5	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-5
+Indiana-Dry6	Ind6	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-6
+Indiana-Dry7	Ind7	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	Fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-7
+Indiana-Dry8	Ind8	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-8
+Indiana-Dry9	Ind9	Phenotype 1	2021	Dried	United States	Midwest, U.S.	Indiana	La Porte A	No fisheye	22.8	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPA-P1-9
+Indiana-Fro1	Ind12	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-1
+Indiana-Fro10	Ind21	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-10
+Indiana-Fro11	Ind22	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-11
+Indiana-Fro12	Ind23	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-12
+Indiana-Fro2	Ind13	Phenotype 2	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	Fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P2-2
+Indiana-Fro3	Ind14	Phenotype 2	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	Fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P2-3
+Indiana-Fro4	Ind15	Phenotype 2	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	Fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P2-4
+Indiana-Fro5	Ind16	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-5
+Indiana-Fro6	Ind17	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-6
+Indiana-Fro7	Ind18	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-7
+Indiana-Fro8	Ind19	Phenotype 1	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	No fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P1-8
+Indiana-Fro9	Ind20	Phenotype 2	2023	Frozen	United States	Midwest, U.S.	Indiana	La Porte B	Fisheye	17.2	n/a	n/a	Below 	225	Below 1000 masl	Hybrid	U.S.-LPB-P2-9
